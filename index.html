@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TODO</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="title">
+        <div class="badge">SEVEN</div>
+        <h1>Task List</h1>
+      </div>
+      <p class="subtitle">Yozing va Enter bosing — belgilash uchun checkboxni bosing</p>
+    </header>
+
+    <div class="top-row">
+      <input
+        id="taskInput"
+        class="form-control"
+        type="text"
+        placeholder="Masalan: JS uyga vazifa..."
+        autocomplete="off"
+      />
+      <button id="addBtn" class="add-btn" type="button">
+        <span class="plus">+</span> Add
+      </button>
+    </div>
+
+    <div class="list-window">
+      <ul id="list" class="list"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
